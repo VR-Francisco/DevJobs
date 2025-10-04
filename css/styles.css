@@ -1,0 +1,64 @@
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary:#1173d4;
+    --card-bg: #0b2a45;
+    /* --background: #06182a; */
+}
+
+main > section:nth-child(2) footer {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+/* @media (width >= 768px) {
+    main > section:nth-child(2) footer {
+        grid-template-columns: repeat(3, 1fr);
+    }
+} */
+
+
+body {
+    font-family: "Montserrat";
+    background-color: var(--background);
+    color: var(--text-primary);
+    min-height: 100vh;
+    display:flex;
+    flex-direction: column;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #ff0000;
+}
+
+article {
+    background-color: var(--card-bg);
+    padding: 2rem;
+    margin-bottom: 16px;
+    border-radius: 0.5rem;
+    box-shadow: 0px 1px 3px 0 rgba(0, 0, 0, 0.5);
+
+    svg {
+        color: var(--primary--light);
+        background: rgba(0, 153, 255, .3);
+        width: 64px;
+        height: 64px;
+        border-radius: 100%;
+        padding: 16px;
+    }
+}
+
+p {
+    color: var(--text-primary);
+}
+
+h3 {
+    font-weight: 500;
+}
